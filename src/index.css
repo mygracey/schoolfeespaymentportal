@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+.container {
+    padding-right: 10%;
+    padding-left: 10%;
+}
+
+::-webkit-scrollbar {
+    width: 1px;
+    background: tomato;
+}

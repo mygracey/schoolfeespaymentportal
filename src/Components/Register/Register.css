@@ -1,0 +1,118 @@
+.register {
+    width: 100vw;
+    min-height: 100vh;
+    background: white;
+
+}
+
+.register nav {
+    width: 100%;
+    height: 4rem;
+    background: transparent;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.register-wrapper {
+    width: 100%;
+    height: 80%;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+.register-wrapper .card-left {
+    width: 50%;
+    height: 100%;
+    border-radius: 2rem;
+}
+
+.register-wrapper .card-left img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 2rem;
+}
+
+.register-wrapper .card-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.register-wrapper .card-right form {
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.register-wrapper .card-right form input {
+    width: 90%;
+    height: 2.5rem;
+    border: 2px solid tomato;
+    color: tomato;
+    border-radius: 2rem;
+    text-align: center;
+    font-size: 1rem;
+    outline: 0;
+
+
+}
+
+.register-wrapper .card-right form .form-input input {
+    border: 0;
+    outline: 0;
+
+}
+
+.register-wrapper .card-right form .form-input {
+    width: 90%;
+    height: 2.5rem;
+    border: 2px solid tomato;
+    margin-bottom: 1rem;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: hidden;
+    outline: 0;
+    color: tomato;
+}
+
+.register-wrapper .card-right form .form-input .input-icon {
+    color: tomato;
+    cursor: pointer;
+}
+
+::placeholder {
+    color: tomato;
+}
+
+.register-wrapper .card-right form button {
+    width: 90%;
+    height: 2.5rem;
+    background: black;
+    color: tomato;
+    font-size: 1rem;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+}
+
+.register-wrapper .card-right form button:hover {
+    background: tomato;
+    color: black;
+    letter-spacing: 1px;
+}
