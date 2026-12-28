@@ -114,6 +114,7 @@ function handlePayment(e){
                     <Link to="/about" className="link">About</Link>
                     <Link to="/faq" className="link">FAQs</Link>
                     <Link to="/contact" className="link">Contact</Link>
+                    <Link to="/dashboard" className="link">Dashboard</Link>
                     <Link to="/logout" className="link btn-logout" onClick={handleSignout}>Logout</Link>
                 </ul>
 
