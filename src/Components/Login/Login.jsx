@@ -122,7 +122,7 @@ function handleCloseMenu(){
                         <button onClick={handleLogin}>Login</button>
                         <div className="account-info">
                             <p>New to the payment portal?</p>
-                            <a href="/register" className="register-link">Create Account</a>
+                            <Link to="/register" className="register-link">Create Account</Link>
                         </div>
                     </form>
                 </div>

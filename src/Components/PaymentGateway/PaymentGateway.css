@@ -146,7 +146,7 @@
     .paymentgateway nav ul {
         position: fixed;
         top: 4rem;
-        right: 0;
+        right: -300px;
         flex-direction: column;
         width: 300px;
         background: white;
@@ -157,6 +157,9 @@
         transition: 0.5s ease;
     }
 
+    .paymentgateway nav .open-menu-icon {
+        display: block;
+    }
 
 }
 
@@ -190,7 +193,7 @@
     .paymentgateway nav ul {
         position: fixed;
         top: 4rem;
-        right: 0;
+        right: -300px;
         flex-direction: column;
         width: 300px;
         background: white;
@@ -199,6 +202,10 @@
         padding: 2rem;
         z-index: 100;
         transition: 0.5s ease;
+    }
+
+    .paymentgateway nav .open-menu-icon {
+        display: block;
     }
 
     .paymentgateway .paymentgateway-container form {

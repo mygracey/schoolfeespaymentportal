@@ -130,7 +130,7 @@ function Register(){
 
 
                         <button onClick={handleRegister}>Create Account</button>
-                        <div className="account-info"><p>Already have an account?</p> <a href="/login" className="login-link">Login</a></div>
+                        <div className="account-info"><p>Already have an account?</p> <Link to="/login" className="login-link">Login</Link></div>
                     </form>
                 </div>
             </div>

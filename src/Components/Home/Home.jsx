@@ -1,12 +1,13 @@
 import shilohlogo from "../../assets/shilohlogo-removebg.png"
 import paymentwallet from "../../assets/paymentwallet-removebg.png"
 import {FaBars, FaTimes,FaWallet} from "react-icons/fa"
-import {Link} from "react-router-dom"
+import {Link,useNavigate} from "react-router-dom"
 
 
 import "./Home.css"
 
 function Home(){
+    const navigate = useNavigate()
 
 function handleOpenMenu(){
     const openMenu = document.querySelector('.open-menu-icon')
@@ -31,6 +32,10 @@ function handleCloseMenu(){
     openMenu.style.display="block"
 
 
+}
+
+function handleGetStarted(){
+    navigate("/login")
 }
     return(
         <section className="home">
@@ -59,7 +64,7 @@ function handleCloseMenu(){
                              way for parents and guardians to pay 
                              school fees and keep track of their
                               children's payment records.</p>
-                              <a href="/register" className="btn-home">Get started</a>
+                              <button className="btn-home" onClick={handleGetStarted}>Get started</button>
                     </div>
                     <div className="card-right">
                         <img src={paymentwallet} className="payment-wallet"/>
