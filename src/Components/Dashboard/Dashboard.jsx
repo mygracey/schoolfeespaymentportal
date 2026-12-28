@@ -98,6 +98,7 @@ function handleLogout(){
                     <Link to="/about" className="link">About</Link>
                     <Link to="/faq" className="link">FAQs</Link>
                     <Link to="/contact" className="link">Contact</Link>
+                    <Link to="/paymentgateway" className="link">SchoolFees Payment</Link>
                     <Link to="/logout" className="link btn-logout" onClick={handleLogout}>Logout</Link>
                 </ul>
                 
