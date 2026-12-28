@@ -121,7 +121,7 @@
     .faq nav ul {
         position: fixed;
         top: 4rem;
-        right: 0;
+        right: -300px;
         flex-direction: column;
         width: 300px;
         height: fit-content;
@@ -159,7 +159,7 @@
     .faq nav ul {
         position: fixed;
         top: 4rem;
-        right: 0;
+        right: -300px;
         flex-direction: column;
         width: 300px;
         height: fit-content;

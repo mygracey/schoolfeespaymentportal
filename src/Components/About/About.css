@@ -97,7 +97,7 @@ h4 {
     .about nav ul {
         position: fixed;
         top: 4rem;
-        right: 0;
+        right: -300px;
         flex-direction: column;
         width: 300px;
         background: white;
