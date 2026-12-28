@@ -1,10 +1,11 @@
 .home {
     width: 100vw;
-    height: calc(100vh - 4rem);
-    background: linear-gradient(rgba(255, 0, 0, 0.4)), url(../../assets/shilohschool.jpg);
+    min-height: 100vh;
+    background: linear-gradient(rgba(100, 0, 0, 0.8)), url(../../assets/shilohschool.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+
 }
 
 .home nav {
@@ -15,6 +16,7 @@
     justify-content: space-between;
     align-items: center;
     overflow-y: hidden;
+    position: fixed;
 }
 
 .home nav ul {
@@ -22,6 +24,18 @@
     justify-content: center;
     align-items: center;
     gap: 2rem;
+}
+
+.home nav .open-menu-icon {
+    font-size: 1.2rem;
+    display: none;
+    cursor: pointer;
+}
+
+.home nav .close-menu-icon {
+    font-size: 1.2rem;
+    display: none;
+    cursor: pointer;
 }
 
 .home nav ul .btn-getstarted {
@@ -37,6 +51,7 @@
     color: red;
     background: white;
     border: 2px solid red;
+    letter-spacing: 2px;
 }
 
 .home nav ul .link {
@@ -63,6 +78,8 @@
     justify-content: center;
     align-items: center;
     height: 80%;
+    padding-top: 5rem;
+
 }
 
 .home .container-wrapper .card-left {
@@ -87,7 +104,7 @@
 
 .home .container-wrapper .card-left .proposal {
     color: white;
-    max-width: 700px;
+    max-width: 500px;
     text-shadow: 0 0 1px black;
 }
 
@@ -100,7 +117,7 @@
     text-decoration: none;
     border-radius: 2rem;
     transition: 0.2s ease-in-out;
-
+    /* border: 2px solid white; */
 }
 
 .home .container-wrapper .card-left .btn-home:hover {
@@ -110,14 +127,142 @@
 }
 
 .home .container-wrapper .card-right {
-    width: 300px;
+    width: 400px;
     height: 100%;
+    overflow-y: hidden;
 }
 
 .home .container-wrapper .card-right .payment-wallet {
-    width: 300px;
-    height: 300px;
+    width: 100%;
+    height: 100%;
     border-radius: 50%;
     border: 5px solid white;
-    margin-top: 3rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+@media(max-width:1000px) {
+    .home {
+        max-width: 1000px;
+        min-height: 100vh;
+    }
+
+    .home nav {
+        max-width: 1000px;
+
+    }
+
+    .home nav ul {
+        position: fixed;
+        top: 4rem;
+        right: -300px;
+        flex-direction: column;
+        width: 300px;
+        background: white;
+        padding: 2rem;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        transition: 0.5s ease;
+    }
+
+    .home .container-wrapper {
+        flex-direction: column;
+        padding-top: 10rem;
+        height: fit-content;
+        padding-bottom: 2rem;
+
+    }
+
+    .home .container-wrapper .card-left {
+        order: 2;
+        padding-top: 2rem;
+    }
+
+    .home .container-wrapper .card-left h1 {
+        font-size: 2rem;
+    }
+
+    .home .container-wrapper .card-right {
+        width: 450px;
+        height: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .home .container-wrapper .card-right .payment-wallet {
+        width: 100%;
+        height: 100%;
+    }
+
+    .home nav .open-menu-icon {
+        display: block;
+    }
+
+
+}
+
+
+
+@media(max-width:600px) {
+    .home {
+        max-width: 600px;
+        min-height: 100vh;
+    }
+
+    .home nav {
+        max-width: 600px;
+
+    }
+
+    .home .container-wrapper {
+
+        flex-direction: column;
+        padding-top: 5rem;
+        height: fit-content;
+        padding-bottom: 2rem;
+        padding-left: 5%;
+        padding-right: 5%;
+
+    }
+
+    .home .container-wrapper .card-left {
+        width: 100%;
+        order: 2;
+
+    }
+
+    .home .container-wrapper .card-left h1 {
+        font-size: 1.5rem;
+        width: auto;
+    }
+
+    .home .container-wrapper .card-left .intro-text {
+        font-size: 0.8rem;
+    }
+
+    .home .container-wrapper .card-left .proposal {
+        font-size: 0.8rem;
+    }
+
+    .home .container-wrapper .card-right {
+        width: 330px;
+        padding-top: 4rem;
+
+
+    }
+
+    .home .container-wrapper .card-right .payment-wallet {
+        width: 100%;
+    }
+
+    .home nav .open-menu-icon {
+        display: block;
+    }
+
+    .home .container-wrapper .card-left .intro-text,
+    .proposal {
+        font-size: 0.9rem;
+    }
+
+
 }

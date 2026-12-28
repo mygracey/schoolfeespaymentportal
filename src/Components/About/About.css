@@ -1,0 +1,169 @@
+.about {
+    width: 100vw;
+    height: calc(100vh - 4rem);
+    background: linear-gradient(rgba(100, 0, 0, 0.8)), url(../../assets/shilohschool.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.about nav {
+    width: 100%;
+    height: 4rem;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+.about nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.about nav ul .link {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s ease;
+}
+
+.about nav ul .link:hover {
+    color: red;
+    font-weight: bold;
+}
+
+.about nav .open-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.about nav .close-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.about-container {
+    width: 100%;
+    height: fit-content;
+    padding-top: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    gap: 1rem;
+}
+
+.about-container .card-left {
+    width: 50%;
+}
+
+.about-container .card-left h2,
+h4 {
+    color: white;
+}
+
+.about-container .para {
+    color: whitesmoke;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+}
+
+.about-container .card-right {
+    width: 50%;
+    border-radius: 2rem;
+    overflow: hidden;
+
+}
+
+.about-container .card-right img {
+    width: 100%;
+    height: 100%;
+    border-radius: 2rem;
+    border: 5px solid white;
+}
+
+
+
+@media(max-width:1000px) {
+    .about {
+        max-width: 1000px;
+        min-height: 100vh;
+    }
+
+    .about nav ul {
+        position: fixed;
+        top: 4rem;
+        right: 0;
+        flex-direction: column;
+        width: 300px;
+        background: white;
+        padding: 2rem;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        transition: 0.5s ease;
+    }
+
+    .about nav .open-menu-icon {
+        display: block;
+    }
+
+    .about .about-container {
+        flex-direction: column;
+        width: 100%;
+        padding-bottom: 1rem;
+        padding-top: 4rem;
+    }
+
+    .about .about-container .card-left {
+        width: 100%;
+    }
+
+    .about .about-container .card-right {
+        width: 100%;
+    }
+}
+
+@media(max-width:600px) {
+    .about {
+        max-width: 600px;
+        min-height: 100vh;
+    }
+
+    /* .about nav ul {
+        position: fixed;
+        top: 4rem;
+        right: 0;
+        flex-direction: column;
+        width: 300px;
+        background: white;
+        padding: 2rem;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        transition: 0.5s ease;
+    } */
+
+    .about nav .open-menu-icon {
+        display: block;
+    }
+
+    .about .about-container {
+        flex-direction: column;
+        width: 100%;
+        padding-bottom: 1rem;
+        padding-top: 4rem;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .about .about-container .card-left {
+        width: 100%;
+    }
+
+    .about .about-container .card-right {
+        width: 100%;
+    }
+}

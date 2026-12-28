@@ -1,22 +1,68 @@
 .register {
     width: 100vw;
     min-height: 100vh;
-    background: white;
+    background: whitesmoke;
 
 }
 
 .register nav {
     width: 100%;
     height: 4rem;
-    background: transparent;
+    position: fixed;
+    background: white;
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: center;
+}
+
+.register nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2rem;
+}
+
+.register nav ul .link {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s ease;
+}
+
+.register nav ul .link:hover {
+    color: red;
+    font-weight: bold;
+}
+
+.register nav ul .btn-login-link {
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    background: red;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.register nav ul .btn-login-link:hover {
+    background: white;
+    border: 2px solid red;
+    letter-spacing: 2px;
+    color: red;
+}
+
+.register nav .open-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.register nav .close-menu-icon {
+    display: none;
+    cursor: pointer;
 }
 
 .register-wrapper {
     width: 100%;
     height: 80%;
+    padding-top: 4rem;
     background: transparent;
     display: flex;
     justify-content: center;
@@ -59,6 +105,7 @@
 .register-wrapper .card-right form input {
     width: 90%;
     height: 2.5rem;
+    background: whitesmoke;
     border: 2px solid tomato;
     color: tomato;
     border-radius: 2rem;
@@ -115,4 +162,146 @@
     background: tomato;
     color: black;
     letter-spacing: 1px;
+}
+
+.register-wrapper .card-right form .account-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.register-wrapper .card-right form .account-info p {
+    color: #333;
+}
+
+.register-wrapper .card-right form .account-info .login-link {
+    text-decoration: none;
+    color: tomato;
+    font-weight: bold;
+}
+
+.register .message {
+    color: gray;
+    margin-bottom: 0.5rem;
+}
+
+
+
+@media(max-width:1000px) {
+    .register {
+        max-width: 1000px;
+    }
+
+    .register nav {
+        max-width: 1000px;
+
+    }
+
+    .register nav .register-menu {
+        position: fixed;
+        top: 4rem;
+        right: -300px;
+        flex-direction: column;
+        background: white;
+        padding: 2rem;
+        width: 300px;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        transition: 0.5s ease;
+    }
+
+    .register nav .open-menu-icon {
+        display: block;
+    }
+
+    .register .register-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .register .register-wrapper .card-left {
+        width: 100%;
+        /* display: none; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 1rem;
+    }
+
+    .register .register-wrapper .card-left img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+    }
+
+    .register .register-wrapper .card-right {
+        width: 100%;
+    }
+
+}
+
+@media(max-width:600px) {
+    .register {
+        max-width: 600px;
+    }
+
+    .register nav {
+        max-width: 600px;
+
+    }
+
+    .register nav .register-menu {
+        position: fixed;
+        top: 4rem;
+        right: -300px;
+        flex-direction: column;
+        background: white;
+        padding: 2rem;
+        width: 300px;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        transition: 0.5s ease;
+    }
+
+    .register nav .open-menu-icon {
+        display: block;
+    }
+
+    .register .register-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .register .register-wrapper .card-left {
+        width: 100%;
+        /* display: none; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 1rem;
+    }
+
+    .register .register-wrapper .card-left img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+    }
+
+    .register .register-wrapper .card-right {
+        width: 100%;
+    }
+
+    .register .register-wrapper .card-right h2 {
+
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
 }

@@ -7,4 +7,45 @@
     align-items: center;
     color: red;
     font-size: 0.8rem;
+    gap: 1rem;
+}
+
+.footer ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+
+.footer .secure-payment {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+@media(max-width:1000px) {
+    .footer {
+        height: 4rem;
+
+    }
+
+    .footer ul {
+        flex-wrap: wrap;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    .footer ul .falock {
+        display: block;
+        margin-bottom: 2.8px;
+    }
+
+
+
+
+
 }

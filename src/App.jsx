@@ -1,4 +1,6 @@
 
+import Logout from "./Components/LogoutPage/LogoutPage"
+import Navbar from "./Components/Navbar/Navbar"
 import PaymentGateway from "./Components/PaymentGateway/PaymentGateway"
 import Home from "./Components/Home/Home"
 import Register from "./Components/Register/Register"
@@ -16,7 +18,7 @@ function App(){
   return(
     <>
     <Router>
-          
+          {/* <Navbar/> */}
         <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/register" element={<Register/>}/>
@@ -26,6 +28,7 @@ function App(){
             <Route path="/contact" element={<Contact/>}/>
             <Route path="/paymentgateway" element={<PaymentGateway/>} />
             <Route path="/dashboard" element={<Dashboard/>}/>
+            <Route path="/logout" element={<Logout/>}/>
             <Route path="*" element={<Error/>}/>
 
         </Routes>

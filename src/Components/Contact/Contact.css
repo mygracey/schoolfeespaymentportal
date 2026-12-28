@@ -1,0 +1,278 @@
+.contact {
+    width: 100vw;
+    height: fit-content;
+    background: whitesmoke;
+
+}
+
+.contact nav {
+    width: 100%;
+    height: 4rem;
+    background: white;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact nav .open-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.contact nav .close-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.contact nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contact nav ul .link {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s ease;
+}
+
+.contact nav ul .link:hover {
+    color: red;
+    font-weight: bold;
+}
+
+.contact .contact-container {
+    display: flex;
+    padding-top: 4rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    gap: 1rem;
+}
+
+.contact .contact-container .info-box {
+    width: 50%;
+    height: fit-content;
+    background: linear-gradient(rgba(255, 255, 255, 0.4)), url(../../assets/shilohschool.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 1rem;
+    border-radius: 2rem;
+    padding: 2rem;
+
+}
+
+.contact .contact-container .info-box .text-box {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contact .contact-container .info-box .text-box p {
+    flex: 70%;
+    color: black;
+    text-shadow: 0 0 2px gray;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.contact .contact-container .info-box .text-box .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.2s ease;
+}
+
+.contact .contact-container .info-box:hover .circle {
+    background: tomato;
+
+}
+
+.contact .contact-container .info-box:hover .circle .info-box-icon {
+    color: black;
+}
+
+.contact .contact-container .info-box .text-box .info-box-icon {
+    font-size: 2rem;
+    display: block;
+    flex: 30%;
+    color: tomato;
+
+}
+
+.contact .contact-container form {
+    width: 50%;
+    height: fit-content;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contact .contact-container form input {
+    width: 100%;
+    height: 2.5rem;
+    border-radius: 2rem;
+    border: 2px solid tomato;
+    color: tomato;
+    font-size: 1rem;
+    text-align: center;
+    background: transparent;
+    outline: 0;
+}
+
+.contact .contact-container form textarea {
+    width: 100%;
+    min-height: 150px;
+    max-height: 200px;
+    background: whitesmoke;
+    margin-bottom: 0.5rem;
+    border-radius: 2rem;
+    border: 2px solid tomato;
+    color: tomato;
+    font-size: 1rem;
+    text-align: center;
+    outline: 0;
+}
+
+.contact .contact-container form button {
+    width: 100%;
+    height: 2.5rem;
+    background: black;
+    color: tomato;
+    border: 0;
+    border-radius: 2rem;
+    transition: 0.2s ease-in-out;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.contact .contact-container form button:hover {
+    background: tomato;
+    color: black;
+    letter-spacing: 1px;
+}
+
+.contact .contact-container form .message-result {
+    margin-top: 1rem;
+    color: green;
+}
+
+
+
+
+@media(max-width:1000px) {
+    .contact {
+        max-width: 1000px;
+    }
+
+    .contact nav {
+        max-width: 1000px;
+
+    }
+
+    .contact nav .contact-menu {
+        position: fixed;
+        top: 4rem;
+        right: -300px;
+        width: 300px;
+        background: white;
+        padding: 2rem;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        flex-direction: column;
+        transition: 0.5s ease;
+    }
+
+    .contact nav .open-menu-icon {
+        display: block;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        padding-bottom: 2rem;
+    }
+
+    .contact .contact-container .info-box {
+        width: 100%;
+
+    }
+
+    .contact .contact-container form {
+        width: 100%;
+    }
+
+}
+
+
+
+@media(max-width:600px) {
+    .contact {
+        max-width: 600px;
+    }
+
+    .contact nav {
+        max-width: 600px;
+
+    }
+
+    .contact nav .contact-menu {
+        position: fixed;
+        top: 4rem;
+        right: -300px;
+        width: 300px;
+        background: white;
+        padding: 2rem;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        flex-direction: column;
+        transition: 0.5s ease;
+    }
+
+    .contact nav .open-menu-icon {
+        display: block;
+    }
+
+    .contact .contact-container {
+        width: 100%;
+        flex-direction: column;
+        padding-bottom: 2rem;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .contact .contact-container .info-box {
+        width: 100%;
+        height: 100%;
+
+    }
+
+    .contact .contact-container form {
+        width: 100%;
+        /* background: white; */
+    }
+
+    .contact .contact-container form input {
+        width: 100%;
+    }
+
+    .contact .contact-container .info-box .text-box .info-box-icon {
+        font-size: 1.5rem;
+    }
+
+    .contact .contact-container .info-box .text-box .circle {
+        width: 60px;
+        height: 60px;
+    }
+
+}

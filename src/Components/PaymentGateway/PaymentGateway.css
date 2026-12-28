@@ -1,0 +1,209 @@
+.paymentgateway {
+    width: 100vw;
+    min-height: 100vh;
+    background: whitesmoke;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.paymentgateway nav {
+    width: 100%;
+    height: 4rem;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+.paymentgateway nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.paymentgateway nav .open-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.paymentgateway nav .close-menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.paymentgateway nav ul .link {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s ease;
+}
+
+.paymentgateway nav ul .link:hover {
+    color: red;
+    font-weight: bold;
+}
+
+.paymentgateway-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 10rem;
+}
+
+.paymentgateway-container .info-text {
+    max-width: 600px;
+    margin-top: 0.5rem;
+    text-align: center;
+    color: #333;
+}
+
+.paymentgateway-container h2 {
+    color: tomato;
+}
+
+.paymentgateway-container form {
+    width: 500px;
+    height: fit-content;
+    padding: 1rem;
+}
+
+.paymentgateway-container form button {
+    width: 100%;
+    height: 2.5rem;
+    background: black;
+    color: tomato;
+    font-size: 1rem;
+    border: 0;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.paymentgateway-container form button:hover {
+    background: tomato;
+    color: black;
+    letter-spacing: 1px;
+}
+
+
+.paymentgateway-container form input {
+    width: 100%;
+    height: 2.5rem;
+    margin-top: 0.5rem;
+    border-radius: 2rem;
+    outline: 0;
+    border: 2px solid tomato;
+    text-align: center;
+    font-size: 1rem;
+    background: transparent;
+    color: tomato;
+}
+
+.paymentgateway-container form button {
+    margin-top: 0.5rem;
+}
+
+.paymentgateway nav ul .btn-logout {
+
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    background: red;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+
+
+
+
+@media(max-width:1000px) {
+    .paymentgateway {
+        max-width: 1000px;
+        height: fit-content;
+    }
+
+    .paymentgateway-container {
+        max-width: 1000px;
+    }
+
+    .paymentgateway .paymentgateway-container .info-text {
+        width: 500px;
+    }
+
+    .paymentgateway .paymentgateway-container .info-text-top {
+        width: 500px;
+        text-align: center;
+    }
+
+    .paymentgateway nav .open-menu-icon {
+        display: block;
+    }
+
+    .paymentgateway nav ul {
+        position: fixed;
+        top: 4rem;
+        right: 0;
+        flex-direction: column;
+        width: 300px;
+        background: white;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        padding: 2rem;
+        z-index: 100;
+        transition: 0.5s ease;
+    }
+
+
+}
+
+@media(max-width:600px) {
+    .paymentgateway {
+        max-width: 600px;
+        height: fit-content;
+    }
+
+    .paymentgateway-container {
+        max-width: 600px;
+    }
+
+    .paymentgateway-container h2 {
+        margin-bottom: 1rem;
+    }
+
+    .paymentgateway .paymentgateway-container .info-text {
+        width: 300px;
+    }
+
+    .paymentgateway .paymentgateway-container .info-text-top {
+        width: 300px;
+        text-align: center;
+    }
+
+    .paymentgateway nav .open-menu-icon {
+        display: block;
+    }
+
+    .paymentgateway nav ul {
+        position: fixed;
+        top: 4rem;
+        right: 0;
+        flex-direction: column;
+        width: 300px;
+        background: white;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+        padding: 2rem;
+        z-index: 100;
+        transition: 0.5s ease;
+    }
+
+    .paymentgateway .paymentgateway-container form {
+        width: 350px;
+    }
+
+
+}

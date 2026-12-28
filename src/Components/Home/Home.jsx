@@ -7,6 +7,31 @@ import {Link} from "react-router-dom"
 import "./Home.css"
 
 function Home(){
+
+function handleOpenMenu(){
+    const openMenu = document.querySelector('.open-menu-icon')
+    const closeMenu = document.querySelector('.close-menu-icon')
+    const homeMenu = document.querySelector('.home-menu')
+
+    homeMenu.style.right="0"
+    closeMenu.style.display="block"
+    openMenu.style.display="none"
+
+
+}
+
+function handleCloseMenu(){
+
+    const openMenu = document.querySelector('.open-menu-icon')
+    const closeMenu = document.querySelector('.close-menu-icon')
+    const homeMenu = document.querySelector('.home-menu')
+
+    homeMenu.style.right="-300px"
+    closeMenu.style.display="none"
+    openMenu.style.display="block"
+
+
+}
     return(
         <section className="home">
             <nav className="container">
@@ -14,13 +39,16 @@ function Home(){
                     <img src={shilohlogo} width="90"/>
                 </div>
 
-                <ul>
+                <ul className="home-menu">
                        <Link to="/" className="link">Home</Link>
                         <Link to="/about" className="link">About</Link>
-                        <Link to="/faq" className="link">FAQ</Link>
+                        <Link to="/faq" className="link">FAQs</Link>
                         <Link to="/contact" className="link">Contact</Link>
                         <Link to="/register" className="btn-getstarted">Get started</Link>
                     </ul>
+
+                    <FaBars className="open-menu-icon" onClick={handleOpenMenu}/>
+                    <FaTimes className="close-menu-icon" onClick={handleCloseMenu}/>
             </nav>
 
                 <div className="container-wrapper container">
