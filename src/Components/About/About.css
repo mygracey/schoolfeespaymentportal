@@ -1,6 +1,6 @@
 .about {
     width: 100vw;
-    height: calc(100vh - 4rem);
+    min-height: 100vh;
     background: linear-gradient(rgba(100, 0, 0, 0.8)), url(../../assets/shilohschool.jpg);
     background-repeat: no-repeat;
     background-position: center;
@@ -58,12 +58,15 @@
 
 .about-container .card-left {
     width: 50%;
+    padding-bottom: 2rem;
 }
 
 .about-container .card-left h2,
 h4 {
     color: white;
 }
+
+.about-container .card-left h4 {}
 
 .about-container .para {
     color: whitesmoke;
